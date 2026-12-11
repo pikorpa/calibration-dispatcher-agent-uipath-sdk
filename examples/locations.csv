@@ -1,0 +1,101 @@
+Clinic ID,Clinic Name,Address,City,Postal Code,Latitude,Longitude,Contact Person,Contact Email,Contact Phone,SLA Hours
+CLI001,Szpital Wojewodzki Nr 1,ul. Arkońska 4,Szczecin,71-455,53.4285,14.5528,Anna Kowalska,a.kowalska@szpital.pl,+48914343434,24
+CLI002,Przychodnia Zdrowie,ul. Grunwaldzka 182,Poznań,60-166,52.4064,16.9252,Tomasz Nowak,t.nowak@zdrowie.pl,+48618888888,48
+CLI003,Centrum Medyczne Centrum,al. Jerozolimskie 123,Warszawa,02-017,52.2297,21.0122,Maria Wisniewska,m.wisniewska@centrum.pl,+48225551234,24
+CLI004,Klinika Audiologiczna,ul. Piłsudskiego 12,Wrocław,50-044,51.1079,17.0385,Jan Kowalczyk,j.kowalczyk@audio.pl,+48713334455,48
+CLI005,Szpital Dziecięcy,ul. Szpitalna 27,Poznań,60-572,52.4012,16.8856,Katarzyna Lewandowska,k.lewandowska@szpital-dzieci.pl,+48617776666,24
+CLI006,Przychodnia Medica,ul. Monte Cassino 40,Szczecin,70-466,53.4395,14.5481,Piotr Zielinski,p.zielinski@medica.pl,+48914567890,72
+CLI007,Centrum Słuchu Pro,ul. Nowy Świat 33,Warszawa,00-029,52.2350,21.0177,Agnieszka Wojcik,a.wojcik@centrum-sluchu.pl,+48226667788,48
+CLI008,Poradnia Laryngologiczna,ul. Świdnicka 50,Wrocław,50-030,51.1054,17.0262,Marcin Kaminski,m.kaminski@laryngo.pl,+48719998877,72
+CLI009,Szpital Uniwersytecki,ul. Przybyszewskiego 49,Poznań,60-355,52.4199,16.9016,Ewa Dabrowska,e.dabrowska@uniwersytecki.pl,+48611112233,24
+CLI010,Przychodnia ProMed,ul. Ku Słońcu 67,Szczecin,71-080,53.4525,14.5003,Robert Szymanski,r.szymanski@promed.pl,+48914445566,72
+CLI011,Centrum Diagnostyczne,ul. Pulawska 455,Warszawa,02-844,52.1621,21.0305,Barbara Jankowska,b.jankowska@diagnostyka.pl,+48223334455,48
+CLI012,Klinika ORL,ul. Borowska 213,Wrocław,50-556,51.0826,17.0048,Andrzej Mazur,a.mazur@orl.pl,+48717778899,72
+CLI013,Przychodnia Rodzinna,ul. Słowackiego 12,Poznań,60-823,52.4321,16.9104,Joanna Krawczyk,j.krawczyk@rodzinna.pl,+48619990011,72
+CLI014,Szpital Miejski,ul. Unii Lubelskiej 1,Szczecin,71-252,53.4150,14.5306,Marek Wójcik,m.wojcik@szpital-miejski.pl,+48911112233,24
+CLI015,Centrum Zdrowia,ul. Marszałkowska 140,Warszawa,00-061,52.2293,21.0149,Dorota Sikora,d.sikora@centrum-zdrowia.pl,+48224445566,48
+CLI016,Poradnia Audiologiczna West,ul. Legnicka 40,Wrocław,53-671,51.1389,16.9737,Krzysztof Baran,k.baran@audio.pl,+48715556677,72
+CLI017,Przychodnia MediCare,ul. Hetmańska 90,Poznań,60-251,52.4510,16.9342,Magdalena Pawlak,m.pawlak@medicare.pl,+48616667788,48
+CLI018,Szpital Kliniczny Central,ul. Banacha 1a,Warszawa,02-097,52.2107,20.9826,Grzegorz Michalski,g.michalski@kliniczny.pl,+48227778899,24
+CLI019,Centrum Medyczne Nord,ul. Niepodległości 30,Szczecin,70-404,53.4308,14.5420,Izabela Nowak,i.nowak@centrum-med.pl,+48918889900,48
+CLI020,Klinika Laryngologiczna South,ul. Traugutta 57,Wrocław,50-417,51.1144,17.0211,Adam Lewandowski,a.lewandowski@laryngo.pl,+48719991122,48
+CLI021,Przychodnia Familia,ul. Garbary 95,Poznań,61-866,52.4158,16.9333,Beata Nowakowska,b.nowakowska@familia.pl,+48612223344,72
+CLI022,Szpital Wojewodzki Nr 2,ul. Arkońska 15,Szczecin,71-456,53.4290,14.5535,Damian Kowalski,d.kowalski@szpital2.pl,+48914556677,24
+CLI023,Centrum Audio Plus,ul. Solidarności 100,Warszawa,03-411,52.2544,20.9965,Elżbieta Mazur,e.mazur@audioplus.pl,+48227889900,48
+CLI024,Poradnia Medyczna West,ul. Grabiszyńska 105,Wrocław,53-503,51.0942,16.9888,Filip Wójcik,f.wojcik@medwest.pl,+48713445566,72
+CLI025,Przychodnia Vita,ul. Dąbrowskiego 79,Poznań,60-529,52.4075,16.9124,Gabriela Sikora,g.sikora@vita.pl,+48619001122,48
+CLI026,Szpital Specjalistyczny,ul. Unii Lubelskiej 10,Szczecin,71-253,53.4155,14.5310,Henryk Pawlak,h.pawlak@specjalistyczny.pl,+48914778899,24
+CLI027,Centrum Laryngologii,ul. Puławska 500,Warszawa,02-845,52.1615,21.0315,Irena Krawczyk,i.krawczyk@laryngologia.pl,+48226889900,48
+CLI028,Klinika Medica Advanced,ul. Borowska 250,Wrocław,50-557,51.0820,17.0050,Jacek Michalski,j.michalski@medica-adv.pl,+48719112233,72
+CLI029,Przychodnia Zdrowie Plus,ul. Słowackiego 20,Poznań,60-824,52.4325,16.9108,Karolina Lewandowska,k.lewandowska@zdrowieplus.pl,+48617223344,48
+CLI030,Szpital Miejski Central,ul. Monte Cassino 50,Szczecin,70-467,53.4400,14.5485,Łukasz Nowak,l.nowak@miejski-central.pl,+48912334455,24
+CLI031,Centrum Diagnostyki,al. Jerozolimskie 150,Warszawa,02-018,52.2300,21.0130,Monika Wojcik,m.wojcik@diagnostyka-waw.pl,+48224556677,48
+CLI032,Poradnia Audiometryczna,ul. Piłsudskiego 20,Wrocław,50-045,51.1082,17.0388,Norbert Kaminski,n.kaminski@audiometria.pl,+48711667788,72
+CLI033,Przychodnia Medix,ul. Grunwaldzka 200,Poznań,60-167,52.4068,16.9255,Olga Kowalczyk,o.kowalczyk@medix.pl,+48616778899,48
+CLI034,Szpital Wojewodzki Nr 3,ul. Arkońska 25,Szczecin,71-457,53.4295,14.5540,Paweł Zielinski,p.zielinski@szpital3.pl,+48913889900,24
+CLI035,Centrum Słuchu Advanced,ul. Nowy Świat 40,Warszawa,00-030,52.2355,21.0180,Renata Kowalska,r.kowalska@sluchu-adv.pl,+48225990011,48
+CLI036,Klinika Laryngo Plus,ul. Świdnicka 60,Wrocław,50-031,51.1058,17.0265,Sebastian Mazur,s.mazur@laryngoplus.pl,+48718001122,72
+CLI037,Przychodnia Familia Plus,ul. Przybyszewskiego 60,Poznań,60-356,52.4203,16.9020,Teresa Lewandowska,t.lewandowska@familiaplus.pl,+48619112233,48
+CLI038,Szpital Specjalistyczny Central,ul. Ku Słońcu 80,Szczecin,71-081,53.4530,14.5008,Urszula Nowak,u.nowak@spec-central.pl,+48912223344,24
+CLI039,Centrum Medyczne Pro,ul. Pulawska 470,Warszawa,02-846,52.1625,21.0310,Władysław Wojcik,w.wojcik@med-pro.pl,+48223334455,48
+CLI040,Poradnia ORL West,ul. Borowska 220,Wrocław,50-558,51.0828,17.0052,Zofia Kaminski,z.kaminski@orl-west.pl,+48716445566,72
+CLI041,Przychodnia Medica Advanced,ul. Słowackiego 30,Poznań,60-825,52.4330,16.9112,Adam Kowalczyk,a.kowalczyk@medica-adv.pl,+48618556677,48
+CLI042,Szpital Miejski North,ul. Unii Lubelskiej 20,Szczecin,71-254,53.4160,14.5315,Barbara Zielinska,b.zielinska@miejski-north.pl,+48911667788,24
+CLI043,Centrum Audio Professional,ul. Marszałkowska 150,Warszawa,00-062,52.2298,21.0152,Czesław Kowalski,c.kowalski@audio-prof.pl,+48222778899,48
+CLI044,Klinika Medyczna South,ul. Legnicka 50,Wrocław,53-672,51.1392,16.9740,Danuta Mazur,d.mazur@med-south.pl,+48714889900,72
+CLI045,Przychodnia Vita Plus,ul. Hetmańska 100,Poznań,60-252,52.4515,16.9346,Edward Lewandowski,e.lewandowski@vitaplus.pl,+48617990011,48
+CLI046,Szpital Kliniczny North,ul. Banacha 10,Warszawa,02-098,52.2112,20.9830,Felicja Nowak,f.nowak@kliniczny-north.pl,+48226001122,24
+CLI047,Centrum Laryngologiczne,ul. Niepodległości 40,Szczecin,70-405,53.4312,14.5425,Grzegorz Wojcik,g.wojcik@laryngo-centrum.pl,+48917112233,48
+CLI048,Poradnia Audiologiczna East,ul. Traugutta 65,Wrocław,50-418,51.1148,17.0215,Helena Kaminska,h.kaminska@audio-east.pl,+48718223344,72
+CLI049,Przychodnia MediCare Plus,ul. Garbary 105,Poznań,61-867,52.4162,16.9337,Igor Kowalczyk,i.kowalczyk@medicare-plus.pl,+48613334455,48
+CLI050,Szpital Wojewodzki Central,ul. Arkońska 35,Szczecin,71-458,53.4300,14.5545,Jadwiga Zielinska,j.zielinska@wojewodzki-central.pl,+48912445566,24
+CLI051,Centrum Słuchu Expert,al. Jerozolimskie 160,Warszawa,02-019,52.2305,21.0135,Karol Kowalski,k.kowalski@sluchu-expert.pl,+48223556677,48
+CLI052,Klinika ORL Expert,ul. Grabiszyńska 120,Wrocław,53-504,51.0945,16.9890,Ludwika Mazur,l.mazur@orl-expert.pl,+48712667788,72
+CLI053,Przychodnia Zdrowie Expert,ul. Dąbrowskiego 90,Poznań,60-530,52.4080,16.9128,Marian Lewandowski,m.lewandowski@zdrowie-expert.pl,+48616778899,48
+CLI054,Szpital Specjalistyczny North,ul. Monte Cassino 60,Szczecin,70-468,53.4405,14.5490,Nina Nowak,n.nowak@spec-north.pl,+48911889900,24
+CLI055,Centrum Diagnostyki Expert,ul. Puławska 520,Warszawa,02-847,52.1620,21.0320,Oskar Wojcik,o.wojcik@diagnostyka-expert.pl,+48224990011,48
+CLI056,Poradnia Medyczna East,ul. Borowska 270,Wrocław,50-559,51.0825,17.0055,Petra Kaminska,p.kaminska@med-east.pl,+48717001122,72
+CLI057,Przychodnia Familia Expert,ul. Słowackiego 40,Poznań,60-826,52.4335,16.9116,Ryszard Kowalczyk,r.kowalczyk@familia-expert.pl,+48618112233,48
+CLI058,Szpital Miejski South,ul. Ku Słońcu 90,Szczecin,71-082,53.4535,14.5012,Stanisława Zielinska,s.zielinska@miejski-south.pl,+48913223344,24
+CLI059,Centrum Medyczne Expert,al. Jerozolimskie 170,Warszawa,02-020,52.2310,21.0140,Tadeusz Kowalski,t.kowalski@med-expert.pl,+48225334455,48
+CLI060,Klinika Laryngo Expert,ul. Piłsudskiego 30,Wrocław,50-046,51.1085,17.0390,Urszula Mazur,u.mazur@laryngo-expert.pl,+48719445566,72
+CLI061,Przychodnia Medix Plus,ul. Grunwaldzka 220,Poznań,60-168,52.4072,16.9258,Władysław Lewandowski,w.lewandowski@medix-plus.pl,+48617556677,48
+CLI062,Szpital Wojewodzki South,ul. Arkońska 45,Szczecin,71-459,53.4305,14.5550,Zofia Nowak,z.nowak@wojewodzki-south.pl,+48911667788,24
+CLI063,Centrum Audio Elite,ul. Nowy Świat 50,Warszawa,00-031,52.2360,21.0185,Andrzej Wojcik,a.wojcik@audio-elite.pl,+48226778899,48
+CLI064,Poradnia ORL Elite,ul. Świdnicka 70,Wrocław,50-032,51.1062,17.0268,Bogusława Kaminska,b.kaminska@orl-elite.pl,+48717889900,72
+CLI065,Przychodnia Vita Expert,ul. Przybyszewskiego 70,Poznań,60-357,52.4207,16.9024,Czesław Kowalczyk,c.kowalczyk@vita-expert.pl,+48618990011,48
+CLI066,Szpital Kliniczny South,ul. Unii Lubelskiej 30,Szczecin,71-255,53.4165,14.5320,Danuta Zielinska,d.zielinska@kliniczny-south.pl,+48913001122,24
+CLI067,Centrum Laryngologii Expert,ul. Pulawska 540,Warszawa,02-848,52.1630,21.0325,Edward Kowalski,e.kowalski@laryngologia-expert.pl,+48224112233,48
+CLI068,Klinika Medyczna Elite,ul. Legnicka 60,Wrocław,53-673,51.1395,16.9743,Felicja Mazur,f.mazur@med-elite.pl,+48715223344,72
+CLI069,Przychodnia MediCare Expert,ul. Hetmańska 110,Poznań,60-253,52.4520,16.9350,Grzegorz Lewandowski,g.lewandowski@medicare-expert.pl,+48619334455,48
+CLI070,Szpital Wojewodzki Elite,ul. Banacha 20,Warszawa,02-099,52.2117,20.9835,Helena Nowak,h.nowak@wojewodzki-elite.pl,+48227445566,24
+CLI071,Centrum Słuchu Premium,ul. Niepodległości 50,Szczecin,70-406,53.4316,14.5430,Igor Wojcik,i.wojcik@sluchu-premium.pl,+48916556677,48
+CLI072,Poradnia Audiologiczna Premium,ul. Traugutta 75,Wrocław,50-419,51.1152,17.0218,Jadwiga Kaminska,j.kaminska@audio-premium.pl,+48719667788,72
+CLI073,Przychodnia Familia Premium,ul. Garbary 115,Poznań,61-868,52.4166,16.9340,Karol Kowalczyk,k.kowalczyk@familia-premium.pl,+48612778899,48
+CLI074,Szpital Miejski Elite,ul. Arkońska 55,Szczecin,71-460,53.4310,14.5555,Ludwika Zielinska,l.zielinska@miejski-elite.pl,+48913889900,24
+CLI075,Centrum Diagnostyki Premium,al. Jerozolimskie 180,Warszawa,02-021,52.2315,21.0145,Marian Kowalski,m.kowalski@diagnostyka-premium.pl,+48226990011,48
+CLI076,Klinika ORL Premium,ul. Grabiszyńska 135,Wrocław,53-505,51.0948,16.9893,Nina Mazur,n.mazur@orl-premium.pl,+48713001122,72
+CLI077,Przychodnia Zdrowie Premium,ul. Dąbrowskiego 100,Poznań,60-531,52.4085,16.9132,Oskar Lewandowski,o.lewandowski@zdrowie-premium.pl,+48617112233,48
+CLI078,Szpital Specjalistyczny Elite,ul. Monte Cassino 70,Szczecin,70-469,53.4410,14.5495,Petra Nowak,p.nowak@spec-elite.pl,+48912223344,24
+CLI079,Centrum Medyczne Premium,ul. Puławska 560,Warszawa,02-849,52.1635,21.0330,Ryszard Wojcik,r.wojcik@med-premium.pl,+48225334455,48
+CLI080,Poradnia Medyczna Premium,ul. Borowska 290,Wrocław,50-560,51.0830,17.0058,Stanisława Kaminska,s.kaminska@med-premium.pl,+48718445566,72
+CLI081,Przychodnia Medix Premium,ul. Słowackiego 50,Poznań,60-827,52.4340,16.9120,Tadeusz Kowalczyk,t.kowalczyk@medix-premium.pl,+48619556677,48
+CLI082,Szpital Kliniczny Elite,ul. Ku Słońcu 100,Szczecin,71-083,53.4540,14.5016,Urszula Zielinska,u.zielinska@kliniczny-elite.pl,+48912667788,24
+CLI083,Centrum Audio Supreme,al. Jerozolimskie 190,Warszawa,02-022,52.2320,21.0150,Władysław Kowalski,w.kowalski@audio-supreme.pl,+48227778899,48
+CLI084,Klinika Laryngo Supreme,ul. Piłsudskiego 40,Wrocław,50-047,51.1088,17.0393,Zofia Mazur,z.mazur@laryngo-supreme.pl,+48718889900,72
+CLI085,Przychodnia Vita Supreme,ul. Grunwaldzka 240,Poznań,60-169,52.4076,16.9261,Adam Lewandowski,a.lewandowski@vita-supreme.pl,+48618990011,48
+CLI086,Szpital Wojewodzki Supreme,ul. Arkońska 65,Szczecin,71-461,53.4315,14.5560,Barbara Nowak,b.nowak@wojewodzki-supreme.pl,+48914001122,24
+CLI087,Centrum Laryngologii Supreme,ul. Nowy Świat 60,Warszawa,00-032,52.2365,21.0190,Czesław Wojcik,c.wojcik@laryngologia-supreme.pl,+48228112233,48
+CLI088,Poradnia ORL Supreme,ul. Świdnicka 80,Wrocław,50-033,51.1066,17.0270,Danuta Kaminska,d.kaminska@orl-supreme.pl,+48719223344,72
+CLI089,Przychodnia MediCare Supreme,ul. Przybyszewskiego 80,Poznań,60-358,52.4211,16.9028,Edward Kowalczyk,e.kowalczyk@medicare-supreme.pl,+48619334455,48
+CLI090,Szpital Specjalistyczny Supreme,ul. Unii Lubelskiej 40,Szczecin,71-256,53.4170,14.5325,Felicja Zielinska,f.zielinska@spec-supreme.pl,+48913445566,24
+CLI091,Centrum Słuchu Ultimate,ul. Pulawska 580,Warszawa,02-850,52.1640,21.0335,Grzegorz Kowalski,g.kowalski@sluchu-ultimate.pl,+48226556677,48
+CLI092,Klinika Medyczna Ultimate,ul. Legnicka 70,Wrocław,53-674,51.1398,16.9746,Helena Mazur,h.mazur@med-ultimate.pl,+48716667788,72
+CLI093,Przychodnia Familia Ultimate,ul. Hetmańska 120,Poznań,60-254,52.4525,16.9354,Igor Lewandowski,i.lewandowski@familia-ultimate.pl,+48617778899,48
+CLI094,Szpital Miejski Ultimate,ul. Banacha 30,Warszawa,02-100,52.2122,20.9840,Jadwiga Nowak,j.nowak@miejski-ultimate.pl,+48228889900,24
+CLI095,Centrum Diagnostyki Ultimate,ul. Niepodległości 60,Szczecin,70-407,53.4320,14.5435,Karol Wojcik,k.wojcik@diagnostyka-ultimate.pl,+48917990011,48
+CLI096,Poradnia Audiologiczna Ultimate,ul. Traugutta 85,Wrocław,50-420,51.1156,17.0221,Ludwika Kaminska,l.kaminska@audio-ultimate.pl,+48719001122,72
+CLI097,Przychodnia Zdrowie Ultimate,ul. Garbary 125,Poznań,61-869,52.4170,16.9344,Marian Kowalczyk,m.kowalczyk@zdrowie-ultimate.pl,+48613112233,48
+CLI098,Szpital Kliniczny Ultimate,ul. Arkońska 75,Szczecin,71-462,53.4320,14.5565,Nina Zielinska,n.zielinska@kliniczny-ultimate.pl,+48914223344,24
+CLI099,Centrum Medyczne Ultimate,al. Jerozolimskie 200,Warszawa,02-023,52.2325,21.0155,Oskar Kowalski,o.kowalski@med-ultimate.pl,+48228334455,48
+CLI100,Klinika Laryngo Ultimate,ul. Grabiszyńska 150,Wrocław,53-506,51.0951,16.9896,Petra Mazur,p.mazur@laryngo-ultimate.pl,+48714445566,72

@@ -1,0 +1,6 @@
+Technician ID,Technician Name,Email,Phone,Specialization,Home Base City
+TECH001,Piotr Kowalski,piotr.kowalski@calibration-services.pl,+48601123456,All,Warszawa
+TECH002,Anna Nowak,anna.nowak@calibration-services.pl,+48602234567,Audiometry,Poznań
+TECH003,Tomasz Wisniewski,tomasz.wisniewski@calibration-services.pl,+48603345678,Tympanometry,Wrocław
+TECH004,Katarzyna Wojcik,katarzyna.wojcik@calibration-services.pl,+48604456789,All,Szczecin
+TECH005,Marcin Lewandowski,marcin.lewandowski@calibration-services.pl,+48605567890,Audiometry,Warszawa

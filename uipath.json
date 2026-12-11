@@ -1,0 +1,177 @@
+{
+    "entryPoints": [
+        {
+            "filePath": "agent",
+            "uniqueId": "13726be8-3ac5-4aae-97c9-de21688d9923",
+            "type": "agent",
+            "input": {
+                "type": "object",
+                "properties": {
+                    "agent_messages": {
+                        "default": [],
+                        "items": {},
+                        "title": "Agent Messages",
+                        "type": "array"
+                    },
+                    "agent_completed": {
+                        "default": false,
+                        "title": "Agent Completed",
+                        "type": "boolean"
+                    },
+                    "routing_plan": {
+                        "additionalProperties": true,
+                        "default": {},
+                        "title": "Routing Plan",
+                        "type": "object"
+                    },
+                    "current_route_index": {
+                        "default": 0,
+                        "title": "Current Route Index",
+                        "type": "integer"
+                    },
+                    "approved_routes": {
+                        "default": [],
+                        "items": {
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "title": "Approved Routes",
+                        "type": "array"
+                    },
+                    "rejected_routes": {
+                        "default": [],
+                        "items": {
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "title": "Rejected Routes",
+                        "type": "array"
+                    },
+                    "workflow_complete": {
+                        "default": false,
+                        "title": "Workflow Complete",
+                        "type": "boolean"
+                    },
+                    "revision_in_progress": {
+                        "default": false,
+                        "title": "Revision In Progress",
+                        "type": "boolean"
+                    },
+                    "current_revision_iteration": {
+                        "default": 0,
+                        "title": "Current Revision Iteration",
+                        "type": "integer"
+                    },
+                    "pending_manager_note": {
+                        "default": "",
+                        "title": "Pending Manager Note",
+                        "type": "string"
+                    },
+                    "max_revision_iterations": {
+                        "default": 3,
+                        "title": "Max Revision Iterations",
+                        "type": "integer"
+                    }
+                },
+                "required": []
+            },
+            "output": {
+                "type": "object",
+                "properties": {
+                    "agent_messages": {
+                        "default": null,
+                        "items": {},
+                        "title": "Agent Messages",
+                        "type": "array"
+                    },
+                    "agent_completed": {
+                        "default": null,
+                        "title": "Agent Completed",
+                        "type": "boolean"
+                    },
+                    "routing_plan": {
+                        "additionalProperties": true,
+                        "default": null,
+                        "title": "Routing Plan",
+                        "type": "object"
+                    },
+                    "current_route_index": {
+                        "default": null,
+                        "title": "Current Route Index",
+                        "type": "integer"
+                    },
+                    "approved_routes": {
+                        "default": null,
+                        "items": {
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "title": "Approved Routes",
+                        "type": "array"
+                    },
+                    "rejected_routes": {
+                        "default": null,
+                        "items": {
+                            "additionalProperties": true,
+                            "type": "object"
+                        },
+                        "title": "Rejected Routes",
+                        "type": "array"
+                    },
+                    "workflow_complete": {
+                        "default": null,
+                        "title": "Workflow Complete",
+                        "type": "boolean"
+                    },
+                    "revision_in_progress": {
+                        "default": null,
+                        "title": "Revision In Progress",
+                        "type": "boolean"
+                    },
+                    "current_revision_iteration": {
+                        "default": null,
+                        "title": "Current Revision Iteration",
+                        "type": "integer"
+                    },
+                    "pending_manager_note": {
+                        "default": null,
+                        "title": "Pending Manager Note",
+                        "type": "string"
+                    },
+                    "max_revision_iterations": {
+                        "default": null,
+                        "title": "Max Revision Iterations",
+                        "type": "integer"
+                    }
+                },
+                "required": []
+            }
+        }
+    ],
+    "bindings": {
+        "version": "2.0",
+        "resources": [
+            {
+                "resource": "asset",
+                "key": "FOLDER_PATH.GoogleMapsApiKey",
+                "value": {
+                    "name": {
+                        "defaultValue": "GoogleMapsApiKey",
+                        "isExpression": false,
+                        "displayName": "Name"
+                    },
+                    "folderPath": {
+                        "defaultValue": "FOLDER_PATH",
+                        "isExpression": true,
+                        "displayName": "Folder Path"
+                    }
+                },
+                "metadata": {
+                    "ActivityName": "retrieve",
+                    "BindingsVersion": "2.2",
+                    "DisplayLabel": "FullName"
+                }
+            }
+        ]
+    }
+}

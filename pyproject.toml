@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calibration-dispatcher-agent"
+version = "0.6.1"
+description = "AI-powered calibration dispatcher with route optimization"
+authors = [{ name = "Piotr Kolakowski", email = "pikorpa@gmail.com" }]
+requires-python = ">=3.11"
+
+dependencies = [
+  "uipath>=2.1.0",
+  "uipath-langchain>=0.0.100",
+  "langchain>=0.1.0",
+  "langgraph>=0.2.0",
+  "pydantic>=2.0.0",
+  "python-dateutil>=2.8.0",
+  "googlemaps>=4.10.0",
+  "python-dotenv>=1.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["main", "mcp_bridge"]
+include-package-data = false
